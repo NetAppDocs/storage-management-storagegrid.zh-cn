@@ -7,7 +7,7 @@ summary: 在向NetApp技术支持提交支持案例之前，您需要将NetApp�
 = 注册以获得支持
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -94,7 +94,7 @@ summary: 在向NetApp技术支持提交支持案例之前，您需要将NetApp�
 . 在控制台的右上角，选择“帮助”图标，然后选择“*支持*”。
 . 从支持注册页面找到您的帐户 ID 序列号。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-serial-number.png["帮助菜单的屏幕截图，其中支持是第一个选项"]
+image:screenshot-serial-number.png["帮助菜单的屏幕截图，其中支持是第一个选项"]
 
 . 导航至 https://register.netapp.com["NetApp 的支持注册网站"^]并选择*我不是注册的NetApp客户*。
 . 填写必填字段（带有红色星号的字段）。
@@ -149,7 +149,7 @@ NetApp应该在此过程中与您联系。这是针对新用户的一次性入�
 .步骤
 . 在控制台的右上角，选择“帮助”图标，然后选择“*支持*”。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-help-support.png["帮助菜单的屏幕截图，其中支持是第一个选项"]
+image:screenshot-help-support.png["帮助菜单的屏幕截图，其中支持是第一个选项"]
 
 . 选择*NSS 管理 > 添加 NSS 帐户*。
 . 当出现提示时，选择“*继续*”以重定向到 Microsoft 登录页面。
@@ -174,9 +174,9 @@ NetApp使用 Microsoft Entra ID 作为特定于支持和许可的身份验证服
 
 ** 成功登录后， NetApp将存储 NSS 用户名。
 +
-这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["三个水平点的图标"] 菜单中显示您的电子邮件。
+这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 image:icon-nss-menu.png["三个水平点的图标"] 菜单中显示您的电子邮件。
 
-** 如果您需要刷新登录凭据令牌，image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["三个水平点的图标"] 菜单中还有 *Update Credentials* 选项。
+** 如果您需要刷新登录凭据令牌，image:icon-nss-menu.png["三个水平点的图标"] 菜单中还有 *Update Credentials* 选项。
 +
 使用此选项会提示您再次登录。请注意，这些帐户的令牌将在 90 天后过期。我们将发布通知来提醒您此事。
 
